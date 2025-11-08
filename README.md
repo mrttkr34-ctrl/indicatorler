@@ -1,0 +1,2 @@
+# indicatorler
+kodlar burda
